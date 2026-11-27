@@ -1,27 +1,35 @@
 
 # Jesús Muñoz Rubio
-
-
-695979283 | jesusmunozrubio@gmail.com | Rivas-Vaciamadrid 28523 (Madrid)
++34 695 97 92 83 | jesusmunozrubio@gmail.com | Rivas-Vaciamadrid, Madrid (28523) | www.linkedin.com/in/jmunozrubio
 
 ---
 
-## Profesional Profile
+## Professional Profile
 
-Dynamic and results-oriented professional with over 15 years of experience in all aspects of the software lifecycle, specializing in software quality and test automation. Proven track record in team and project management, focusing on digital transformation and innovative technological solutions that drive organizational growth.
-
-## Objective
-
-Aspire to lead the digital transformation and process improvement in an innovative organization, implementing technological strategies that enhance operational efficiency and customer experience.
+Strategic leader with over 20 years of experience transforming the software lifecycle into high-profitability assets. Expert in aligning technology with the bottom line, optimizing security posture, and reducing the attack surface by 40% under efficient EBITDA management. With advanced training in Artificial Intelligence applied to business, I specialize in leading digital transformation, cyber-resilience, and scaling technical operations through ERP (Odoo) implementation, automation, and high-performance team leadership.
 
 ## Experience
 
-### 10/2013 – Present
+### 10/2026 – Present
+
+*Senior Consultant & Lead Odoo Developer / Founder at EvoluxIT (https://evoluxit.es)*
+
+- Led end-to-end digital transformation projects through the implementation, customization, and version migration of Odoo ERP across various sectors (consulting, wellness, and sports).
+- Developed complex and robust modules natively aligned and integrated with Odoo's standard codebase, ensuring long-term system scalability and sustainability.
+- Provided technical leadership in critical business integrations, building custom solutions on standard modules including POS (Point of Sale), HR, Project Management, Approval Workflows, E-commerce, Helpdesk, and bespoke brand themes.
+- Designed and architected corporate mobile ecosystems, including native mobile app development using Expo integrated in real time with Odoo's logic and API (success case in the wellness/fitness center sector).
+- Successfully executed Odoo version migrations, ensuring data integrity, critical business process mapping, and seamless operational continuity for strategic consulting clients (such as itegGO Consulting).
+
+### 10/2023 – 10/2026
 
 *CIO & CISO at itegGO Consulting*
 
+- Defined company strategy aligned with the organization's mission and values.
 - Defined and deployed security and cyber-resilience controls across the company's infrastructure and endpoints, enhancing security posture, achieving ISO27001 and ENS certification, and reducing the attack surface by 40% within a budget of 5% of EBITDA.
 - Established and reported security KPIs to the executive team, facilitating informed decision-making.
+- Defined personal objectives and identified performance metrics for both individual and departmental goals.
+- Defined and implemented Systems area procedures, evaluating compliance and proposing continuous improvements.
+- Designed and managed the department's budget.
 
 ### 10/2018 - 10/2023
 
